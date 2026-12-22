@@ -527,7 +527,7 @@
 
       catalogGrid.innerHTML = list.map(item => `
         <article class="frosted-card frosted-hover rounded-3xl overflow-hidden flex flex-col">
-          <div class="relative h-48 flex items-center justify-center border-b border-maroon/10" style="background: ${item.bg};">
+          <div class="relative aspect-square overflow-hidden flex items-center justify-center border-b border-maroon/10" style="background: ${item.bg};">
             <span class="absolute top-3 left-3 rounded-full bg-white/80 backdrop-blur px-2.5 py-0.5 text-[11px] font-medium text-ink">
               ${item.category}
             </span>
